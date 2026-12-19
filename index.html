@@ -1,0 +1,31 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dòng Dòng Studio · 12 mẫu 3D · V2.6.2</title><link rel="stylesheet" href="style.css">
+<header><div><img src="white.png" alt="Dòng Dòng"><b>YOUR BAG, YOUR WAY – DESIGN BEFORE YOU ARRIVE.</b><div id="langs" role="group" aria-label="Language"><button data-l="vi" lang="vi">VI</button><button data-l="en" lang="en">EN</button><button data-l="zh" lang="zh-CN">中文</button></div></div></header>
+<main>
+<div class="title"><h1 id="title"></h1><div id="promise"></div></div>
+<div class="layout">
+<div id="stage">
+<div class="top"><b id="label"></b><button id="upload"></button><button id="guide">?</button></div>
+<canvas id="view" width="1000" height="920"></canvas><video hidden playsinline muted></video>
+<div id="compare"><div id="modes"><button id="flat">2D</button><button id="solid">3D</button></div><button hidden id="freeze"></button></div>
+<div id="orbitTools" hidden><button id="spin"></button><button id="zoomOut" aria-label="−">−</button><button id="zoomLevel" aria-label="Reset">100%</button><button id="zoomIn" aria-label="+">+</button></div>
+<div id="message" role="status"></div>
+<div id="loading" hidden role="status"><span id="loadingText"></span><progress id="loadingBar" max="1"></progress></div>
+<div id="loadError" hidden role="alert"><span id="loadErrorText"></span><button id="loadRetry"></button></div>
+<div id="tools"></div></div>
+<aside>
+<nav id="types"></nav><div id="models"></div>
+<h2 id="product"></h2><div id="size"></div>
+<div id="refs"><button id="sample"></button><label id="heightRow" hidden><input id="stature" type="range" min="145" max="190" value="158" aria-label="cm"> <span id="heightLabel"></span></label></div><div id="fit"><div class="fitrow"><button id="v1"></button><button id="prev">V2.5</button><button id="v2"></button><button id="calibrate"></button></div><div class="fitrow"><span id="readout"></span><button id="forget"></button></div></div>
+<div class="row"><b id="paint"></b><button id="reset"></button></div>
+<div id="parts"></div><div id="palette"></div>
+<div id="extras">
+<div class="cloth"><b id="material"></b><button id="previous"></button><button id="latest"></button><button id="occlusion"></button></div>
+<div id="way" hidden><button id="loops"></button> <button id="cross"></button></div><div id="sling"><label id="short" for="lengthControl"></label><input id="lengthControl" type="range" min="0" max="100" value="55"><span id="long"></span><button id="normal"></button></div><div id="carryRow" hidden><button id="carryFront"></button> <button id="carryRear"></button></div><div id="strapNote"></div></div>
+<div id="dynamics" hidden><button id="rigid"></button><button id="swing"></button><button id="release"></button></div>
+<div id="adjust"><label for="yaw" id="yawlabel"></label><input type="range" min="-180" max="180" step="1" value="0" id="yaw"><button id="center">0°</button></div>
+<div id="explain"></div><div class="actions"><button id="camera"></button><button id="save"></button></div><p id="privacy"></p>
+<button id="keep"></button>
+</aside></div>
+<footer><span id="slogan"></span><span id="note"></span></footer>
+</main><dialog><button id="close">×</button><div id="body"></div></dialog>
+<script src="wear.bundle.js"></script><script src="qr.js"></script><script src="app.js"></script></html>
